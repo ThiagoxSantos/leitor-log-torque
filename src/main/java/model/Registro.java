@@ -2,18 +2,52 @@ package model;
 
 import java.time.LocalDateTime;
 
+import javax.persistence.Column;
+import javax.persistence.Entity;
+import javax.persistence.GeneratedValue;
+import javax.persistence.GenerationType;
+import javax.persistence.Id;
+import javax.persistence.Table;
+
+@Entity
+@Table(name = "registro")
 public class Registro {
 
+	@Id
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
+	private long idRegistro;
+	
+	@Column(name="dataDispositivo")
 	private LocalDateTime dataDispositivo;
+	
+	@Column(name="etanolCombustivel")
 	private float etanolCombustivel;
+	
+	@Column(name="nivelCombustivel")
 	private float nivelCombustivel;
+	
+	@Column(name="posicaoBorboleta")
 	private float posicaoBorboleta;
+	
+	@Column(name="rpmMotor")
 	private int rpmMotor;
+	
+	@Column(name="tempAmbiente")
 	private float tempAmbiente;
+	
+	@Column(name="tempIntake")
 	private float tempIntake;
+	
+	@Column(name="tempLiqRadiador")
 	private float tempLiqRadiador;
+	
+	@Column(name="pressaoTurbo")
 	private float pressaoTurbo;
+	
+	@Column(name="velocidade")
 	private int velocidade;
+	
+	@Column(name="voltagem")
 	private float voltagem;
 
 	public Registro() {
@@ -27,6 +61,14 @@ public class Registro {
 				+ "\n" + "Pressao turbo: " + pressaoTurbo + "\n" + "TPS: " + posicaoBorboleta
 				+ "\n" + "% Etanol: " + etanolCombustivel + "\n" + "Nivel tanque: " + nivelCombustivel
 				+ "\n" + "Bateria: " + voltagem;
+	}
+
+	public long getIdRegistro() {
+		return idRegistro;
+	}
+
+	public void setIdRegistro(long idRegistro) {
+		this.idRegistro = idRegistro;
 	}
 
 	public LocalDateTime getDataDispositivo() {

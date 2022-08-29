@@ -16,13 +16,7 @@ public class csvFileReader {
 
 	private static Logger logger = Logger.getLogger(csvFileReader.class);
 
-	private final String FILE_PATH_TRIB = "utils/files/trackLog*.csv";
 	private final String FILE_PATH = "utils/files";
-
-	private final String FILE_KEY_OSTUP = "OSTUP";
-	private final String FILE_KEY_ATRIB = "ATRIB";
-
-	// private HashMap<String, String> filePathMap;
 
 	private List<Registro> registroList;
 
@@ -30,10 +24,6 @@ public class csvFileReader {
 
 	public csvFileReader() {
 		this.registroList = new ArrayList<Registro>();
-//        this.filePathMap = new HashMap<>();
-
-//        this.filePathMap.put(FILE_KEY_OSTUP, FILE_PATH_OSTUP);
-//        this.filePathMap.put(FILE_KEY_ATRIB, FILE_PATH_TRIB);
 	}
 
 	public List<Registro> getRegistrosCSV() {
