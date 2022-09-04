@@ -15,9 +15,9 @@ public class AppMain {
 			
 			new Controller().processo();
 			
-			System.exit(0);
-			
 			logger.info("Fim Processo");
+			
+			System.exit(0);
 		} catch (Exception e) {
 			logger.error("Erro na execucao: " + e);
 			System.exit(0);

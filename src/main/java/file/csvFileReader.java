@@ -86,14 +86,14 @@ public class csvFileReader {
 				if (isFirstLoop) {
 					logger.debug("Coletando a primeira linha do arquivo (titulos), para construir o objeto Registro");
 					fillRowTitles(columns);
-				} else {
+				} else if (!columns[0].contains("Time")){
 					logger.debug("Coletando todas as linhas do arquivo (exceto titulos), para construir o objeto Registro");
 
 					Registro registro = new registroBuilder().formatRowValuesRegistro(columns, columnTitles);
 					if (registro != null) {
 						registroList.add(registro);
 						cont++;
-						logger.info("registro buildado e adicionado na lista");
+						logger.debug("registro buildado e adicionado na lista");
 					}
 
 				}
@@ -120,11 +120,11 @@ public class csvFileReader {
 			columnTitles = new String[columns.length];
 			logger.debug("Linha de titulos coletadas: " + columnTitles);
 			for (int i = 0; i < columns.length; i++) {
-				logger.info("Preenchendo o titulo em uma variavel global.");
+				logger.debug("Preenchendo o titulo em uma variavel global.");
 				columnTitles[i] = columns[i].trim();
 				logger.debug("Coluna de titulo (global) preenchida: " + columnTitles[i]);
 			}
-			logger.info("Todas as colunas de titulo foram lidas, processo encerrado");
+			logger.debug("Todas as colunas de titulo foram lidas, processo encerrado");
 		} catch (Exception e) {
 			logger.error("Erro ao preencher campos (titulos) do CSV. Detalhes: " + e);
 		}

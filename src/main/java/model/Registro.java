@@ -55,12 +55,12 @@ public class Registro {
 	}
 	
 	public String toString() {
-		return "Data do registro: " + dataDispositivo + "\n" + "Velocidade: " + velocidade
-				+ "\n" + "RPM: " + rpmMotor + "\n" + "Temperatura radiador: " + tempLiqRadiador
-				+ "\n" + "Temperatura intake: " + tempIntake + "\n" + "Temperatura ambiente: " + tempAmbiente
-				+ "\n" + "Pressao turbo: " + pressaoTurbo + "\n" + "TPS: " + posicaoBorboleta
-				+ "\n" + "% Etanol: " + etanolCombustivel + "\n" + "Nivel tanque: " + nivelCombustivel
-				+ "\n" + "Bateria: " + voltagem;
+		return " Data do registro: " + dataDispositivo + " Velocidade: " + velocidade
+				+ " RPM: " + rpmMotor + " Temperatura radiador: " + tempLiqRadiador
+				+ " Temperatura intake: " + tempIntake+ " Temperatura ambiente: " + tempAmbiente
+				+ " Pressao turbo: " + pressaoTurbo + " TPS: " + posicaoBorboleta
+				+ " % Etanol: " + etanolCombustivel + " Nivel tanque: " + nivelCombustivel
+				+ " Bateria: " + voltagem + "\n";
 	}
 
 	public long getIdRegistro() {

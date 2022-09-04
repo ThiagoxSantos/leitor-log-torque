@@ -20,27 +20,27 @@ public class Controller {
 
 		for (Registro rgst : listRegistro) {
 			//System.out.println("-----------------------_" + cont + "º_Registro_-----------------------");
-			// System.out.println(rgst.toString());
-			System.out.print("Data do registro: " + rgst.getDataDispositivo());
-			System.out.print(" / Velocidade: " + rgst.getVelocidade());
-			System.out.print(" / RPM: " + rgst.getRpmMotor());
-			System.out.print(" / Temperatura radiador: " + rgst.getTempLiqRadiador());
-			System.out.print(" / Temperatura intake: " + rgst.getTempIntake());
-			System.out.print(" / Temperatura ambiente: " + rgst.getTempAmbiente());
-			System.out.print(" / Pressao turbo: " + rgst.getPressaoTurbo());
-			System.out.print(" / TPS: " + rgst.getPosicaoBorboleta());
-			System.out.print(" / % Etanol: " + rgst.getEtanolCombustivel());
-			System.out.print(" / Nivel tanque: " + rgst.getNivelCombustivel());
-			System.out.println(" / Bateria: " + rgst.getVoltagem());
+			logger.info(rgst.toString());
+//			logger.info("Data do registro: " + rgst.getDataDispositivo());
+//			logger.info(" / Velocidade: " + rgst.getVelocidade());
+//			logger.info(" / RPM: " + rgst.getRpmMotor());
+//			logger.info(" / Temperatura radiador: " + rgst.getTempLiqRadiador());
+//			logger.info(" / Temperatura intake: " + rgst.getTempIntake());
+//			logger.info(" / Temperatura ambiente: " + rgst.getTempAmbiente());
+//			logger.info(" / Pressao turbo: " + rgst.getPressaoTurbo());
+//			logger.info(" / TPS: " + rgst.getPosicaoBorboleta());
+//			logger.info(" / % Etanol: " + rgst.getEtanolCombustivel());
+//			logger.info(" / Nivel tanque: " + rgst.getNivelCombustivel());
+//			logger.info(" / Bateria: " + rgst.getVoltagem());
 //			System.out.println("--------------------------------------------------------------");
 			cont++;
 		}
 
-		System.out.println("######################################################");
-		System.out.println("Deseja inserir os " + listRegistro.size() + " registros no banco de dados ?");
-		System.out.println("1 - Sim");
-		System.out.println("2 - Nao");
-		System.out.println("######################################################");
+		logger.info("######################################################");
+		logger.info("Deseja inserir os " + listRegistro.size() + " registros no banco de dados ?");
+		logger.info("1 - Sim");
+		logger.info("2 - Nao");
+		logger.info("######################################################");
 
 		Scanner teclado = new Scanner(System.in);
 		int x = teclado.nextInt();
