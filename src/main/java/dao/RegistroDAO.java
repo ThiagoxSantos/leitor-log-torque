@@ -18,8 +18,6 @@ public class RegistroDAO {
 		try {
 			
 			db.getTransaction().begin();
-			
-			rgst.setDataDispositivo(rgst.getDataDispositivo().minusHours(3));
 
 			db.persist(rgst);
 
