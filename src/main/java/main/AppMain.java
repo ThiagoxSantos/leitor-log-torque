@@ -6,7 +6,7 @@ import controller.Controller;
 
 public class AppMain {
 
-	private static Logger logger = Logger.getLogger(AppMain.class);
+	private static final Logger logger = Logger.getLogger(AppMain.class);
 
 	public static void main(String[] args) {
 

@@ -1,4 +1,4 @@
-package builder;
+﻿package builder;
 
 import java.text.Normalizer;
 import java.time.LocalDate;
@@ -153,6 +153,10 @@ public class registroBuilder {
 						registro.setVelocidade(Integer.parseInt(value));
 					} else if (titleValue.equalsIgnoreCase("Voltage (OBD Adapter)(V)")) {
 						registro.setVoltagem(Float.parseFloat(value));
+					} else if (titleValue.equalsIgnoreCase("Catalyst Temperature (Bank 1 Sensor 1)(Â°C)")) {
+						registro.setTempCatalisador(Float.parseFloat(value));
+					} else if (titleValue.equalsIgnoreCase("Horsepower (At the wheels)(hp)")) {
+						registro.setCvNaRoda(value.equals("-") ? 0 : Float.parseFloat(value));
 					}
 				}
 				

@@ -49,6 +49,12 @@ public class Registro {
 	
 	@Column(name="voltagem")
 	private float voltagem;
+	
+	@Column(name="cvNaRoda")
+	private float cvNaRoda;
+	
+	@Column(name="tempCatalisador")
+	private float tempCatalisador;
 
 	public Registro() {
 
@@ -60,7 +66,8 @@ public class Registro {
 				+ " Temperatura intake: " + tempIntake+ " Temperatura ambiente: " + tempAmbiente
 				+ " Pressao turbo: " + pressaoTurbo + " TPS: " + posicaoBorboleta
 				+ " % Etanol: " + etanolCombustivel + " Nivel tanque: " + nivelCombustivel
-				+ " Bateria: " + voltagem + "\n";
+				+ " Bateria: " + voltagem + " Cavalos na roda: " + cvNaRoda 
+				+ " Temperatura do catalisador: " + tempCatalisador + "\n";
 	}
 
 	public long getIdRegistro() {
@@ -157,5 +164,21 @@ public class Registro {
 
 	public void setVoltagem(float voltagem) {
 		this.voltagem = voltagem;
+	}
+
+	public float getCvNaRoda() {
+		return cvNaRoda;
+	}
+
+	public void setCvNaRoda(float cvNaRoda) {
+		this.cvNaRoda = cvNaRoda;
+	}
+
+	public float getTempCatalisador() {
+		return tempCatalisador;
+	}
+
+	public void setTempCatalisador(float tempCatalisador) {
+		this.tempCatalisador = tempCatalisador;
 	}
 }
